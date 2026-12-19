@@ -42,9 +42,14 @@ node scripts/gateway.mjs   # 终端 2：对外网关，:27841
 
 ## 方式二：用现成安装包
 
-到仓库的 Releases 页面下载 `墨笺-安装版-x.y.z.exe`（NSIS 安装）或 `墨笺-便携版-x.y.z.exe`（免安装），双击运行。
+到仓库的 [Releases](https://github.com/hwwclc/markdown-editor/releases/latest) 页面下载：
 
-> 如果 Releases 里还没有附件，说明安装包没上传到仓库（体积 700 MB 上下，作者一般只本地留存）。这时请用方式一，或找作者要一份。
+| 文件 | 说明 |
+| --- | --- |
+| `Mojian-Setup-0.1.0.exe` | 安装版，80 MB，向导安装，自带桌面与开始菜单快捷方式 |
+| `Mojian-Portable-0.1.0.exe` | 便携版，80 MB，免安装单文件，双击即用 |
+
+装完双击图标即可，不必再开终端。安装包未做代码签名，Windows 可能提示「未知发布者」，选「更多信息 → 仍要运行」。
 
 ## 首次启动会发生什么
 

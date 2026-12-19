@@ -29,6 +29,8 @@ npm run dist:win
 - `墨笺-安装版-x.y.z.exe` —— NSIS 安装包
 - `墨笺-便携版-x.y.z.exe` —— 免安装，解压即用
 
+本地打包出来是中文文件名；官方 [Releases](https://github.com/hwwclc/markdown-editor/releases/latest) 上的附件为了链接兼容改成了 `Mojian-Setup-x.y.z.exe` 与 `Mojian-Portable-x.y.z.exe`，内容一致。
+
 `electron-builder.yml` 里刻意关掉了签名与 rcedit 改写（`signAndEditExecutable: false`），原因是本机没有代码签名证书、rcedit 在部分环境会因权限失败。副作用是未签名的 exe 首次运行可能被 SmartScreen 拦一下，点「更多信息」→「仍要运行」。
 
 ## 启动器怎么工作

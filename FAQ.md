@@ -102,7 +102,7 @@ powershell -ExecutionPolicy Bypass -File scripts\install-cert.ps1
 
 **为什么仓库里没有 exe**
 
-`release/` 被 `.gitignore` 排除，安装包单个体积 700 MB 上下，不适合放 Git 历史。需要的话自己 `npm run dist:win`，或找作者要。
+`release/` 被 `.gitignore` 排除，安装包单个体积 80 MB 上下，不适合放 Git 历史。官方包放在 [Releases](https://github.com/hwwclc/markdown-editor/releases/latest)；想自己出包就 `npm run dist:win`。
 
 ---
 
