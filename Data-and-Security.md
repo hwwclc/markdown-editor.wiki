@@ -83,7 +83,7 @@ Copy-Item -Recurse D:\AI\markdown-editor\certs  D:\备份\mojian-certs-2026-12-1
 - 仓库是 **Public**，代码、`server/api.ts`、网关逻辑都公开可读
 - 代码里**不含**任何默认口令；初始口令一律运行时随机生成
 - 仍然建议：**不要**把自己机器的 `data/`、`certs/` 提交上去，也不要贴截图里带真实 token / 口令的内容
-- 仓库目前**没有 LICENSE 文件**，默认保留所有权利。想让它成为真正的开源项目，需要自己补一个（MIT / Apache-2.0 都常见）
+- 许可证是 **MIT**（仓库根目录 `LICENSE`，版权行 `Copyright (c) 2026 hwwclc`），可自由使用、修改、分发，保留版权与许可声明即可
 
 ## 相关页面
 

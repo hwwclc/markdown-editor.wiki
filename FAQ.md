@@ -98,7 +98,7 @@ powershell -ExecutionPolicy Bypass -File scripts\install-cert.ps1
 
 **有 LICENSE 吗**
 
-仓库当前没有 LICENSE 文件，默认保留所有权利。要开源复用请先补许可证。
+有，**MIT**。见仓库根目录 `LICENSE`，版权行是 `Copyright (c) 2026 hwwclc`。可以自由使用、修改、商用、再分发，只要在副本里保留版权声明和这段许可声明；出问题作者不承担担保责任。
 
 **为什么仓库里没有 exe**
 
